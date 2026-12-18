@@ -24,9 +24,15 @@
 
 ➡️ **[Démo en ligne](https://secprep-vert.vercel.app)** · **[Code](https://github.com/eliDaniel007/secprep)** — Next.js · TypeScript · Prisma · PostgreSQL
 
+## 🛡️ Projet phare (défensif) — Mini SOC sur Raspberry Pi 5
+**Laboratoire de sécurité défensive (mini SOC)** monté de A à Z sur Raspberry Pi 5 : **IDS Suricata** (règles personnalisées), **SIEM Wazuh** en machine virtuelle, et **alertes physiques** en Python/GPIO (LED, buzzer, écran LCD). Chaîne de détection validée par un **exercice offensif contrôlé** depuis Kali (scan de ports, force brute SSH), avec **rapport et réponse à incident** et correspondance **MITRE ATT&CK**.
+
+➡️ **[Démo vidéo](https://elidaniel007.github.io/assets/demo-alerte.mp4)** · **[Code](https://github.com/eliDaniel007/mini-soc-pi)** — Suricata · Wazuh · Raspberry Pi · Python · Kali Linux · MITRE ATT&CK
+
 ## 🔐 Autres projets de sécurité
 | Projet | Description | Liens |
 |---|---|---|
+| **Mini SOC (Raspberry Pi 5)** | IDS Suricata, SIEM Wazuh, alertes GPIO ; exercice offensif + MITRE ATT&CK | [Démo vidéo](https://elidaniel007.github.io/assets/demo-alerte.mp4) · [Code](https://github.com/eliDaniel007/mini-soc-pi) |
 | **Authentification OTP (2FA)** | Jetons temporaires, validation serveur, journaux sécurisés | [Démo](https://authentification-otp.onrender.com/) · [Code](https://github.com/eliDaniel007/OTP) |
 | **Chiffrement & hachage** | AES, RSA, SHA-256, MD5 — cryptographie appliquée | [Démo](https://hachage-md5.onrender.com/) · [Code](https://github.com/eliDaniel007/PasswordHashingApp) |
 | **Générateur de wordlists** | Dictionnaires pour le pentesting | [Démo](https://generateur-dictionnaire.onrender.com/) · [Code](https://github.com/eliDaniel007/DictionnaryApp.github.io) |
@@ -35,10 +41,13 @@
 ## 🧰 Compétences
 ![](https://img.shields.io/badge/-SIEM-0B5394)
 ![](https://img.shields.io/badge/-Suricata%20(IDS)-C00)
+![](https://img.shields.io/badge/-Wazuh-00C176)
 ![](https://img.shields.io/badge/-Wireshark-1679A7?logo=wireshark&logoColor=white)
 ![](https://img.shields.io/badge/-tcpdump-333333)
 ![](https://img.shields.io/badge/-VirusTotal%20/%20IoC-394EFF)
+![](https://img.shields.io/badge/-MITRE%20ATT%26CK-B00020)
 ![](https://img.shields.io/badge/-Kali%20Linux-557C94?logo=kalilinux&logoColor=white)
+![](https://img.shields.io/badge/-Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)
 ![](https://img.shields.io/badge/-NIST%20RMF%2FCSF-1F3D5C)
 ![](https://img.shields.io/badge/-ISO%2027001-1F3D5C)
 ![](https://img.shields.io/badge/-OWASP-000?logo=owasp&logoColor=white)
