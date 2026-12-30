@@ -38,6 +38,11 @@
 | **Générateur de wordlists** | Dictionnaires pour le pentesting | [Démo](https://generateur-dictionnaire.onrender.com/) · [Code](https://github.com/eliDaniel007/DictionnaryApp.github.io) |
 | **Analyses d'incidents & audits** | Botium, SYN flood, force brute, NIST CSF | [Rapports](https://github.com/eliDaniel007/cybersecurity-analyses) |
 
+## 🧪 Projet passion — Atelier des molécules
+**Application web pour construire des molécules en 3D**, atome par atome, et voir les électrons former chaque liaison : formes 3D calculées dans le navigateur, connexion à la base **PubChem**, fiches explicatives, liens de partage et mode défi. Né de mon amour pour la chimie, et du plaisir de coder.
+
+➡️ **[Démo en ligne](https://atelier-molecules.vercel.app)** · **[Code](https://github.com/eliDaniel007/atelier-molecules)** — JavaScript · Three.js · API REST · Vercel
+
 ## 🧰 Compétences
 ![](https://img.shields.io/badge/-SIEM-0B5394)
 ![](https://img.shields.io/badge/-Suricata%20(IDS)-C00)
@@ -55,6 +60,7 @@
 ![](https://img.shields.io/badge/-Cryptographie-6C63FF)
 ![](https://img.shields.io/badge/-C%23%20/%20.NET-512BD4?logo=csharp&logoColor=white)
 ![](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![](https://img.shields.io/badge/-JavaScript%20/%20Three.js-F7DF1E?logo=javascript&logoColor=black)
 ![](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white)
 ![](https://img.shields.io/badge/-Bash%20/%20Linux-4EAA25?logo=gnubash&logoColor=white)
 
